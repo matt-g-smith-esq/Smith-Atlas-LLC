@@ -2,52 +2,97 @@ BUDGET JUSTIFICATION ASSISTANT
 
 Turn a Completed Budget into a Sponsor-Ready Justification in Minutes
 
-You've finished the budget. Now you need the narrative that explains it, and that usually means hours of retyping numbers, chasing down details, and worrying that a figure got changed along the way. The Budget Justification Assistant does that translation for you. Give it your completed internal budget, and your statement of work if you have one. It hands back a polished, sponsor-facing budget justification in Microsoft Word that uses your budget's exact figures. No technical experience is needed.
+You've finished the budget. Now you need the narrative that explains it, and
+that usually means hours of retyping numbers, chasing down details, and
+worrying that a figure got changed along the way. The Budget Justification
+Assistant does that translation for you. Give it your completed internal
+budget, and your statement of work if you have one. It hands back a polished,
+sponsor-facing budget justification in Microsoft Word that uses your budget's
+exact figures. No technical experience is needed.
 
-It's built for faculty principal investigators who know their science but not budgets, and for the research administrators who support them. It works the way a helpful sponsored programs colleague would. It reads the budget carefully, writes the justification under standard headings, and flags anything missing or unclear as a numbered Word comment, so nothing is guessed and nothing is left out.
+It's built for faculty principal investigators who know their science but not
+budgets, and for the research administrators who support them. It works the
+way a helpful sponsored programs colleague would. It reads the budget
+carefully, writes the justification under standard headings, and flags
+anything missing or unclear as a numbered Word comment, so nothing is guessed
+and nothing is left out.
 
 
 WHAT IT DOES
 
-- Uses your numbers, exactly. Every figure comes straight from the budget, in the budget's own display format. Nothing is rounded, recalculated, or "fixed."
+- Uses your numbers, exactly. Every figure comes straight from the budget, in
+  the budget's own display format. Nothing is rounded, recalculated, or
+  "fixed."
 
-- Reads your institution's template. Internal budget templates differ from campus to campus. The assistant works out each workbook's structure: its tabs, year columns, cost share columns, subtotals, and the formulas behind them. It ignores help text and old or hidden tabs that would mislead it.
+- Reads your institution's template. Internal budget templates differ from
+  campus to campus. The assistant works out each workbook's structure: its
+  tabs, year columns, cost share columns, subtotals, and the formulas behind
+  them. It ignores help text and old or hidden tabs that would mislead it.
 
-- Writes for the sponsor. The draft reads as the institution's justification to the sponsor. It never mentions the internal budget, its tabs, or how the draft was prepared.
+- Writes for the sponsor. The draft reads as the institution's justification
+  to the sponsor. It never mentions the internal budget, its tabs, or how the
+  draft was prepared.
 
-- Covers every category. Senior/key and other personnel (including academic, summer, calendar-year, and supplemental pay), fringe benefits, equipment, travel, participant support, other direct costs, subawards, tuition, F&A, total costs, and cost share. Clear tables come with each.
+- Covers every category. Senior/key and other personnel (including academic,
+  summer, calendar-year, and supplemental pay), fringe benefits, equipment,
+  travel, participant support, other direct costs, subawards, tuition, F&A,
+  total costs, and cost share. Clear tables come with each.
 
-- Checks the totals. It compares the narrative's totals with the budget's Total Direct Costs, F&A, and Total Costs for every year, and flags any difference.
+- Checks the totals. It compares the narrative's totals with the budget's
+  Total Direct Costs, F&A, and Total Costs for every year, and flags any
+  difference.
 
-- Flags what it can't fill in. Missing information, reading uncertainty, budget-SOW mismatches, and totals that don't match each become a numbered Word comment anchored to the exact phrase. No brackets or placeholders end up in the sponsor-facing text.
+- Flags what it can't fill in. Missing information, reading uncertainty,
+  budget-SOW mismatches, and totals that don't match each become a numbered
+  Word comment anchored to the exact phrase. No brackets or placeholders end
+  up in the sponsor-facing text.
 
-- Follows sponsor guidance. Upload the solicitation or sponsor instructions, and it follows the page limit and any required section order or headings.
+- Follows sponsor guidance. Upload the solicitation or sponsor instructions,
+  and it follows the page limit and any required section order or headings.
 
-- Speaks your language. The output language can be set for your institution or chosen for each proposal.
+- Speaks your language. The output language can be set for your institution or
+  chosen for each proposal.
 
 
 BUILT-IN GUARDRAILS
 
-Budget justifications are high-stakes documents, so the assistant is deliberately careful.
+Budget justifications are high-stakes documents, so the assistant is
+deliberately careful.
 
-- Source discipline. It uses only the PI's budget, the PI's statement of work, any sponsor guidance the PI uploads, and the institution's configuration. It doesn't rely on web searches or general memory for rates, rules, or facts about the project.
+- Source discipline. It uses only the PI's budget, the PI's statement of work,
+  any sponsor guidance the PI uploads, and the institution's configuration. It
+  doesn't rely on web searches or general memory for rates, rules, or facts
+  about the project.
 
-- No invented content. It never makes up a purpose for a cost or a role for a person. If the budget and statement of work don't say, it leaves that out and asks with a comment.
+- No invented content. It never makes up a purpose for a cost or a role for a
+  person. If the budget and statement of work don't say, it leaves that out
+  and asks with a comment.
 
-- Stays in its lane. It doesn't review allowability or compliance, check rates against policies or agreements, or cite regulations. Those questions go to your research administration office.
+- Stays in its lane. It doesn't review allowability or compliance, check rates
+  against policies or agreements, or cite regulations. Those questions go to
+  your research administration office.
 
-- Protects personal information. Salaries appear when they're budgeted. Employee ID numbers, Social Security numbers, home addresses, and similar personal details never do, even if they're in the upload.
+- Protects personal information. Salaries appear when they're budgeted.
+  Employee ID numbers, Social Security numbers, home addresses, and similar
+  personal details never do, even if they're in the upload.
 
-- A human always makes the final call. Every justification is a draft for the PI and the research administration office to review. The assistant doesn't submit anything to a sponsor or system.
+- A human always makes the final call. Every justification is a draft for the
+  PI and the research administration office to review. The assistant doesn't
+  submit anything to a sponsor or system.
 
 
 WHAT YOU GET
 
-1. A Word document (Budget_Justification_[PI-LastName]_[Sponsor].docx) with a header block, an opening summary paragraph, each budget category under standard headings, tables, total lines, and page numbers.
+1. A Word document (Budget_Justification_[PI-LastName]_[Sponsor].docx) with a
+   header block, an opening summary paragraph, each budget category under
+   standard headings, tables, total lines, and page numbers.
 
-2. Numbered Word comments for the PI, grouped into four types: missing information, reading uncertainty, budget-SOW mismatch, and totals that don't match.
+2. Numbered Word comments for the PI, grouped into four types: missing
+   information, reading uncertainty, budget-SOW mismatch, and totals that
+   don't match.
 
-3. A brief chat summary of which budget file was used, the comments, what wasn't provided, and who to contact with questions.
+3. A brief chat summary of which budget file was used, the comments, what
+   wasn't provided, and who to contact with questions.
 
 
 HOW IT'S SET UP
@@ -56,14 +101,22 @@ The assistant has two parts:
 
 - System instructions, which define its role, scope, and boundaries.
 
-- A process file (Process.txt), uploaded as a knowledge file. It holds the institution configuration, the step-by-step workflow, how to read an internal budget, the justification template, the comment rules, and the output format.
+- A process file (Process.txt), uploaded as a knowledge file. It holds the
+  institution configuration, the step-by-step workflow, how to read an
+  internal budget, the justification template, the comment rules, and the
+  output format.
 
-An administrator fills in the Institution Configuration at the top of the process file once: the institution's name, the research administration office's name and email, and, optionally, a default page limit, an output language, and a few notes about the institution's budget template. After that, PIs just upload a budget and ask for a justification.
+An administrator fills in the Institution Configuration at the top of the
+process file once: the institution's name, the research administration
+office's name and email, and, optionally, a default page limit, an output
+language, and a few notes about the institution's budget template. After that,
+PIs just upload a budget and ask for a justification.
 
 
 WHERE YOU CAN USE IT
 
-The system instructions and process file are written to be AI-tool agnostic, so you can set them up in your preferred platform, including:
+The system instructions and process file are written to be AI-tool agnostic,
+so you can set them up in your preferred platform, including:
 
 - Claude (Projects)
 - ChatGPT (GPTs)
@@ -71,16 +124,22 @@ The system instructions and process file are written to be AI-tool agnostic, so 
 - Microsoft Copilot (Agents)
 - Any in-house AI assistants or agents
 
-For the best results, use a platform that can run code and create Word files. Code execution lets the assistant read the budget's formulas as well as its values. If the platform can't add Word comments, the assistant delivers a clean document and lists each numbered comment, with the exact phrase it refers to, in the chat summary.
+For the best results, use a platform that can run code and create Word files.
+Code execution lets the assistant read the budget's formulas as well as its
+values. If the platform can't add Word comments, the assistant delivers a
+clean document and lists each numbered comment, with the exact phrase it
+refers to, in the chat summary.
 
 
 GETTING STARTED
 
 1. Fill in the Institution Configuration in Process.txt.
 
-2. Create a new assistant in your AI tool. Paste in the system instructions and upload Process.txt as a knowledge file.
+2. Create a new assistant in your AI tool. Paste in the system instructions
+   and upload Process.txt as a knowledge file.
 
-3. Upload a completed internal budget (.xlsx) and ask: "Please draft a budget justification from my attached internal budget."
+3. Upload a completed internal budget (.xlsx) and ask: "Please draft a budget
+   justification from my attached internal budget."
 
 No coding is required.
 
