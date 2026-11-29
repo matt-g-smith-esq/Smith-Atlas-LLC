@@ -10,12 +10,17 @@ budget, and your statement of work if you have one. It hands back a polished,
 sponsor-facing budget justification in Microsoft Word that uses your budget's
 exact figures. No technical experience is needed.
 
-It's built for faculty principal investigators who know their science but don't
-have time for this extra administrative burden, and for the research administrators
-who support them. It works the way a helpful sponsored programs colleague would.
-It reads the budget carefully, writes the justification under standard headings, 
-and flags anything missing or unclear as a numbered Word comment, so nothing is 
-guessed and nothing is left out.
+It's built for faculty principal investigators (PI) who know their science but
+don't have time for this extra administrative burden, and for the research
+administrators who support them. It works the way a helpful sponsored programs
+colleague would. It reads the budget carefully, writes the justification under
+standard headings, and flags anything missing or unclear as a numbered Word
+comment, so nothing is guessed and nothing is left out.
+
+It comes in two versions: an Assistant version you can set up in almost any AI
+tool, and a Skill version for AI tools that support Agent Skills, such as
+Claude. Both follow the same workflow and guardrails and produce the same Word
+document.
 
 WHAT IT DOES
 
@@ -91,9 +96,9 @@ WHAT YOU GET
 3. A brief chat summary of which budget file was used, the comments, what
    wasn't provided, and who to contact with questions.
 
-HOW IT'S SET UP
+HOW IT'S SET UP: ASSISTANT VERSION
 
-The assistant has two parts:
+The Assistant version has two parts:
 
 - System instructions, which define its role, scope, and boundaries.
 
@@ -107,8 +112,6 @@ process file once: the institution's name, the research administration
 office's name and email, and, optionally, a default page limit, an output
 language, and a few notes about the institution's budget template. After that,
 PIs just upload a budget and ask for a justification.
-
-WHERE YOU CAN USE IT
 
 The system instructions and process file are written to be AI-tool agnostic,
 so you can set them up in your preferred platform, including:
@@ -125,7 +128,38 @@ values. If the platform can't add Word comments, the assistant delivers a
 clean document and lists each numbered comment, with the exact phrase it
 refers to, in the chat summary.
 
+HOW IT'S SET UP: SKILL VERSION
+
+The Skill version packages the same assistant as an Agent Skill: a folder of
+instructions and scripts that the AI loads on its own whenever someone asks
+for a budget justification or budget narrative. There's no separate assistant
+to create and nothing to paste. Once the skill is uploaded and turned on, it's
+available in any conversation.
+
+The skill folder contains:
+
+- SKILL.md, which defines the role, scope, workflow, and firm limits.
+
+- config.md, the same Institution Configuration as the Assistant version,
+  filled in once by an administrator before the skill is zipped and uploaded.
+
+- Reference files covering how to read an internal budget, the justification
+  template and comment rules, and the output format.
+
+- Two Python scripts. The first inventories the budget workbook: it flags
+  hidden, help, and rate tabs, finds the year and cost share columns, lists
+  each line with its amounts, formulas, and cell comments, and compares the
+  category totals with Total Direct Costs for each year. The second builds the
+  formatted Word document with real, numbered Word comments.
+
+Because the scripts handle the workbook reading and the Word formatting, the
+Skill version gives more consistent results from one budget to the next, and
+its comments are always true Word comments. It needs an AI tool that supports
+Agent Skills, such as Claude, with code execution turned on.
+
 GETTING STARTED
+
+Assistant version:
 
 1. Fill in the Institution Configuration in Process.txt.
 
@@ -135,7 +169,17 @@ GETTING STARTED
 3. Upload a completed internal budget (.xlsx) and ask: "Please draft a budget
    justification from my attached internal budget."
 
-No coding is required.
+Skill version:
+
+1. Fill in the Institution Configuration in config.md.
+
+2. Zip the skill folder and upload it in your AI tool's skills settings. Make
+   sure code execution is turned on.
+
+3. In any conversation, attach a completed internal budget (.xlsx) and ask:
+   "Please draft a budget justification from my attached internal budget."
+
+No coding is required for either version.
 
 ------------------------------------------------------------
 Copyright 2026 Smith-Atlas LLC
