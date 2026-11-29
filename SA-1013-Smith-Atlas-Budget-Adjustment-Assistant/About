@@ -3,20 +3,19 @@ BUDGET JUSTIFICATION ASSISTANT
 Turn a Completed Budget into a Sponsor-Ready Justification in Minutes
 
 You've finished the budget. Now you need the narrative that explains it, and
-that usually means hours of retyping numbers, chasing down details, and
+that usually means time spent retyping numbers, chasing down details, and
 worrying that a figure got changed along the way. The Budget Justification
 Assistant does that translation for you. Give it your completed internal
 budget, and your statement of work if you have one. It hands back a polished,
 sponsor-facing budget justification in Microsoft Word that uses your budget's
 exact figures. No technical experience is needed.
 
-It's built for faculty principal investigators who know their science but not
-budgets, and for the research administrators who support them. It works the
-way a helpful sponsored programs colleague would. It reads the budget
-carefully, writes the justification under standard headings, and flags
-anything missing or unclear as a numbered Word comment, so nothing is guessed
-and nothing is left out.
-
+It's built for faculty principal investigators who know their science but don't
+have time for this extra administrative burden, and for the research administrators
+who support them. It works the way a helpful sponsored programs colleague would.
+It reads the budget carefully, writes the justification under standard headings, 
+and flags anything missing or unclear as a numbered Word comment, so nothing is 
+guessed and nothing is left out.
 
 WHAT IT DOES
 
@@ -53,7 +52,6 @@ WHAT IT DOES
 - Speaks your language. The output language can be set for your institution or
   chosen for each proposal.
 
-
 BUILT-IN GUARDRAILS
 
 Budget justifications are high-stakes documents, so the assistant is
@@ -80,7 +78,6 @@ deliberately careful.
   PI and the research administration office to review. The assistant doesn't
   submit anything to a sponsor or system.
 
-
 WHAT YOU GET
 
 1. A Word document (Budget_Justification_[PI-LastName]_[Sponsor].docx) with a
@@ -93,7 +90,6 @@ WHAT YOU GET
 
 3. A brief chat summary of which budget file was used, the comments, what
    wasn't provided, and who to contact with questions.
-
 
 HOW IT'S SET UP
 
@@ -112,7 +108,6 @@ office's name and email, and, optionally, a default page limit, an output
 language, and a few notes about the institution's budget template. After that,
 PIs just upload a budget and ask for a justification.
 
-
 WHERE YOU CAN USE IT
 
 The system instructions and process file are written to be AI-tool agnostic,
@@ -130,7 +125,6 @@ values. If the platform can't add Word comments, the assistant delivers a
 clean document and lists each numbered comment, with the exact phrase it
 refers to, in the chat summary.
 
-
 GETTING STARTED
 
 1. Fill in the Institution Configuration in Process.txt.
@@ -142,7 +136,6 @@ GETTING STARTED
    justification from my attached internal budget."
 
 No coding is required.
-
 
 ------------------------------------------------------------
 Copyright 2026 Smith-Atlas LLC
