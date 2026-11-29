@@ -2,7 +2,7 @@
 
 This repository contains AI tools built by [Smith-Atlas LLC](https://www.smith-atlas.com) for the people who do regulatory, compliance, and contracting work every day: attorneys, contract managers, procurement offices, sponsored programs offices, and research administrators.
 
-Each tool was designed by an attorney and contracts professional with years of experience in commercial contracting and research administration. They are released here as open source under the [MIT License](LICENSE), free to use, adapt, and build on.
+Each tool was designed by an attorney and research administrator with years of experience in commercial contracting and research administration. They are released here as open source under the [MIT License](LICENSE), free to use, adapt, and build on.
 
 ## Why these tools are here
 
